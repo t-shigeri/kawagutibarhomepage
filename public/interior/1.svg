@@ -1,0 +1,5 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" fill="#181b1e"/>
+<rect x="50" y="50" width="300" height="200" fill="#caa76a" rx="8"/>
+<text x="200" y="160" fill="#111315" text-anchor="middle" font-family="Arial" font-size="16">店内 1</text>
+</svg>
